@@ -1,9 +1,12 @@
 // Dev notice overlay
 setTimeout(function () {
+    if (localStorage.getItem('devNoticeSeen')) return;
+
     var overlay = document.getElementById('dev_overlay');
     overlay.classList.add('visible');
 
     document.getElementById('dev_close').addEventListener('click', function () {
+        localStorage.setItem('devNoticeSeen', 'true');
         overlay.style.opacity = '0';
         setTimeout(function () {
             overlay.style.display = 'none';
