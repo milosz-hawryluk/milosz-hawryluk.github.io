@@ -1,3 +1,16 @@
+// Dev notice overlay
+setTimeout(function () {
+    var overlay = document.getElementById('dev_overlay');
+    overlay.classList.add('visible');
+
+    document.getElementById('dev_close').addEventListener('click', function () {
+        overlay.style.opacity = '0';
+        setTimeout(function () {
+            overlay.style.display = 'none';
+        }, 400);
+    });
+}, 1000);
+
 document.querySelectorAll('[data-pl]').forEach(el => {
     el.textContent = el.dataset[lang];
 });
