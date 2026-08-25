@@ -1,22 +1,16 @@
-// Dev notice overlay
 setTimeout(function () {
     if (localStorage.getItem('devNoticeSeen')) return;
 
     var overlay = document.getElementById('dev_overlay');
-    overlay.classList.add('visible');
+    overlay.style.display = 'flex';
+    setTimeout(function () { overlay.classList.add('visible'); }, 10);
 
     document.getElementById('dev_close').addEventListener('click', function () {
         localStorage.setItem('devNoticeSeen', 'true');
         overlay.style.opacity = '0';
-        setTimeout(function () {
-            overlay.style.display = 'none';
-        }, 400);
+        setTimeout(function () { overlay.style.display = 'none'; }, 400);
     });
 }, 1000);
-
-document.querySelectorAll('[data-pl]').forEach(el => {
-    el.textContent = el.dataset[lang];
-});
 
 // Scrolling the pages and highlighting the navbar
 
