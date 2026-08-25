@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio - Home page</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <div class="navbar">
+
+            <ul class="navbar_list">
+
+                <li class="nav_link"><a href="#About_Me">About Me</a></li>
+                <li>|</li>
+                <li class="nav_link"><a href="#Experience">Experience</a></li>
+                <li>|</li>
+                <li class="nav_link"><a href="#Education">Education</a></li>
+                <li>|</li>
+                <li class="nav_link"><a href="#Skills">Skills</a></li>
+                <li>|</li>
+                <li class="nav_link"><a href="#Contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="scroll_Btn" id="scrollBtn">
+
+        <svg width="100" height="100" class="circle">
+            <circle cx="50" cy="50" r="40" fill="#ededed"/>
+        </svg>
+
+        <img class="arrow_down" src="https://cdn3.iconfinder.com/data/icons/google-material-design-icons/48/ic_keyboard_arrow_down_48px-128.png"/>
+
+    </div>
+
+    <div class="slides" id="About_Me">
+
+        <div class="text_container">
+
+            <svg viewBox="0 0 1000 10" width="100%" height="10" preserveAspectRatio="none">
+                <rect x="0" y="0" width="1000" height="5" fill="black" id="thick_line"/>
+            </svg>
+
+            <h1>ABOUT ME</h1>
+            <p>Hi, I'm Miłosz - a QA professional who got into testing through video games. Four years in, I've worked on titles like Avowed and Dying Light 2, plus a bunch of smaller international projects.</p><br>
+
+            <p>These days I work as a Software Tester at Gdańsk University of Technology, where I handle manual, automated, and API testing for university web applications - a change I made to broaden my QA experience.</p><br>
+
+            <p>I'm ISTQB - CTFL certified, and currently studying Management Psychology at WSB Merito University in Gdańsk. My goal is to move into a QA Lead / Team Lead role, so I'm working on the people side, not just the technical one.</p><br>
+
+            <p>Want to learn more about my experiences and skill set? Keep scrolling to find out.</p><br>
+            <br>
+            <br>
+            <i style="font-size: 10px;">
+                Graphics Disclaimer<br>
+                <p>Most of the graphics and visual assets used on this website were not created by me. They are presented for demonstration and portfolio purposes, with all rights belonging to their respective authors and copyright holders.</p><br>
+            </i>
+
+            <div class="line_container">
+                <svg viewBox="0 0 1000 10" width="100%" height="5" preserveAspectRatio="none">
+                    <rect x="0" y="0" width="1000" height="5" fill="black" id="slim_line"/>
+                </svg>
+            </div>
+
+        </div>
+
+        <div class="img_container">
+
+            <img src="images/photo.jpg" alt="Photo of me" class="photo"/>
+
+        </div>
+    </div>
+
+    <div class="slides" id="Experience">
+
+        <div class="experience_tile">
+
+            <img src="images/tiles/gamedev-img.png" alt="gamedev img" class="experience_img"/>
+            <a href="sub-pages\experience\experience_gamedev.html"><div class="experience_button">Gamedev</div></a>
+
+        </div>
+
+        <div class="experience_tile">
+
+            <img src="images/tiles/websites-img.jpg" alt="websites img" class="experience_img"/> <!--Image by StockSnap from Pixabay-->
+            <a href="sub-pages\experience\experience_websites.html"><div class="experience_button">Websites</div></a>
+
+        </div>
+
+        <div class="experience_tile">
+
+            <img src="images/tiles/other-img.jpg" alt="others img" class="experience_img"/> <!-- Image by Markus Winkler from Pixabay-->
+            <a href="sub-pages\experience\experience_other.html"><div class="experience_button">Other</div></a>
+
+        </div>
+
+    </div>
+
+    <div class="slides" id="Education">
+
+        <div class="line_container_top">
+            <svg viewBox="0 0 1000 10" width="100%" height="10" preserveAspectRatio="none">
+                <rect x="20" y="0" width="1000" height="5" fill="black" id="thick_line"/>
+            </svg>
+        </div>
+
+        <div class="flip_card">
+
+            <div class="flip_card_inner">
+
+                <div class="flip_card_front">
+
+                    <img src="images/icons/icon-computer.png" alt="icon-computer" class="icon_big"/>
+                    <h2>IT</h2>
+
+                </div>
+
+                <div class="flip_card_back">
+                    <h3>IT</h3>
+                    <p>My interest in computers and technology started early, so a technical secondary school (Technikum) with an IT specialization was an easy choice. I graduated as an IT Technician, earning two vocational qualifications: EE.08 and EE.09.</p><br>
+
+                    <p>I also completed additional courses in soldering, Windows Fundamentals, and professional English for the ICT and electronics industry - practical extras that broadened my technical foundation before I found my way into QA.</p><br>
+                    <a href="sub-pages\education\education_it.html"><u>Show more</u> <i class="fa-solid fa-arrow-right"></i></a>
+                    <img src="images/icons/icon-computer.png" alt="icon-computer" class="icon_small"/>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip_card">
+
+            <div class="flip_card_inner">
+
+                <div class="flip_card_front">
+
+                    <img src="images/icons/icon-brain.png" alt="icon-brain" class="icon_big"/>
+                    <h2>Psychology</h2>
+
+                </div>
+
+                <div class="flip_card_back">
+                    <h3>Psychology</h3>
+                    <p>To grow into a Lead role, I decided technical skills alone wouldn't be enough - understanding people and how teams work matters just as much. That's why I'm currently studying Psychology in Business at WSB Merito University in Gdańsk, specializing in Management Psychology.</p><br>
+
+                    <p>The program covers leadership, team dynamics, decision-making in a business context, and productivity management.</p><br>
+                    <a href="sub-pages\education\education_psychology.html"><u>Show more</u> <i class="fa-solid fa-arrow-right"></i></a>
+                    <img src="images/icons/icon-brain.png" alt="icon-brain" class="icon_small"/>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip_card">
+
+            <div class="flip_card_inner">
+
+                <div class="flip_card_front">
+
+                    <img src="images/icons/icon-bug.png" alt="icon-bug" class="icon_big"/>
+                    <h2>QA</h2>
+                </div>
+                <div class="flip_card_back">
+                    <h3>QA</h3>
+                    <p>Most of my QA knowledge comes from self-driven learning rather than a formal program. I hold the ISTQB - CTFL certification, and beyond that, I've taught myself API testing, test automation, and Agile methodologies - mostly through Udemy courses, day-to-day work experience, and conversations with people in the field. I keep building on that as the field evolves.</p><br>
+
+                    <p>While working in game development, I also took part in internal QA training sessions, which taught me the ins and outs of QA in that specific industry, including game-testing tools, methods, and Compliance QA (CQA) knowledge.</p><br>
+                    <a href="sub-pages\education\education_qa.html"><u>Show more</u> <i class="fa-solid fa-arrow-right"></i></a>
+                    <img src="images/icons/icon-bug.png" alt="icon-bug" class="icon_small"/>
+                </div>
+            </div>
+        </div>
+
+        <div class="line_container_bot">
+            <svg viewBox="0 0 1000 10" width="100%" height="5" preserveAspectRatio="none">
+                <rect x="20" y="0" width="1000" height="5" fill="black" id="slim_line"/>
+            </svg>
+        </div>
+
+    </div>
+
+    <div class="slides" id="Skills">
+
+        <div class="line_container_top">
+            <svg viewBox="0 0 1000 10" width="100%" height="10" preserveAspectRatio="none">
+                <rect x="0" y="0" width="1000" height="5" fill="black" id="thick_line"/>
+            </svg>
+        </div>
+
+        <div class="skills_container">
+
+            <h3>Programming Languages</h3>
+
+            <ul class="skills_level">
+                <li style="margin-left: 5%;">Novice</li>
+                <li style="margin-left: 4.5%;">Advanced Beginner</li>
+                <li style="margin-left: 1%;">Competent</li>
+                <li style="margin-left: 4%;">Proficient</li>
+                <li style="margin-left: 7%;">Expert</li>
+            </ul>
+
+            <div class="page_contents">
+
+                <div class="pages">
+
+                    <div class="page" id="bars">
+
+                        <div class="skill_line_container">
+                            <div class="skill_line"></div>
+                            <div class="skill_line"></div>
+                            <div class="skill_line"></div>
+                            <div class="skill_line"></div>
+                            <div class="skill_line"></div>
+                        </div>
+                    </div>
+
+                    <div class="page" id="bars_two">
+
+                        <div class="skill_line_container">
+                            <div class="skill_line"></div>
+                            <div class="skill_line"></div>
+                            <div class="skill_line"></div>
+                            <div class="skill_line"></div>
+                            <div class="skill_line"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="buttons">
+
+                <button class="prev"><img src="images/icons/icon-left-arrow.png" class="vertical_arrows"/>
+                    <span class="arrow_tooltip">Previous page</span>
+                </button>
+                <button class="next"><img src="images/icons/icon-right-arrow.png" class="vertical_arrows"/>
+                    <span class="arrow_tooltip">Next page</span>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="skills_container">
+
+            <h3>Other Skills/Tools</h3>
+
+            <div class="page_contents" id="other_skills">
+
+                <div class="pages">
+
+                </div>
+
+            </div>
+
+            <div class="buttons">
+
+                <button class="prev"><img src="images/icons/icon-left-arrow.png" class="vertical_arrows"/>
+                    <span class="arrow_tooltip">Previous page</span>
+                </button>
+                <button class="next"><img src="images/icons/icon-right-arrow.png" class="vertical_arrows"/>
+                    <span class="arrow_tooltip">Next page</span>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="skills_container">
+
+            <h3>QA Tools</h3>
+
+            <div class="page_contents">
+
+                <div class="pages">
+
+                    <div class="page" id="issue-track">
+
+                        <h4>Issue tracking</h4>
+
+                        <div class="tools"></div>
+
+                    </div>
+
+                    <div class="page" id="test-cases">
+
+                        <h4>Managing test cases</h4>
+
+                        <div class="tools"></div>
+
+                    </div>
+
+                    <div class="page" id="documentation">
+
+                        <h4>Writing documentation</h4>
+
+                        <div class="tools"></div>
+
+                    </div>
+
+                    <div class="page" id="api">
+
+                        <h4>API Testing</h4>
+
+                        <div class="tools"></div>
+
+                    </div>
+
+                    <div class="page" id="automation">
+
+                        <h4>Test automation</h4>
+
+                        <div class="tools"></div>
+
+                    </div>
+
+                </div>
+
+                <h5>Hover over tool to view years of experience</h5>
+
+            </div>
+
+            <div class="buttons">
+
+                <button class="prev"><img src="images/icons/icon-left-arrow.png" class="vertical_arrows"/>
+                    <span class="arrow_tooltip">Previous page</span>
+                </button>
+                <button class="next"><img src="images/icons/icon-right-arrow.png" class="vertical_arrows"/>
+                    <span class="arrow_tooltip">Next page</span>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="skills_container">
+
+            <h3>Soft skills</h3>
+
+            <div class="page_contents">
+
+                <h4>CliftonStrengths</h4>
+
+                <div class="clifton_layout">
+
+                    <ol class="clifton">
+                        <li style="color: #7b2481;" class="soft_skill" data-description="<b>Belief</b> theme describes individuals with deep, unchanging core values. Driven by a strong moral compass and a sense of purpose, they are passionate, altruistic, and deeply committed to causes they find meaningful. They require their work to align with their foundational principles. <br><b>Belief</b> is classified under the <b>Executing domain</b>, meaning people with this strength possess the drive to turn their convictions into action and make tangible things happen.">Belief</li>
+                        <li style="color: #e97200;" class="soft_skill" data-description="<b>Communication</b> theme describes individuals who naturally put thoughts into words. They are captivators, storytellers, and highly expressive presenters. They use verbal and written communication to spark interest, keep people engaged, and drive action.<br><b>Communication</b> belongs to the <b>Influencing domain</b>, meaning people with this strength possess the drive to take charge, speak up, and ensure their ideas are heard.">Communication</li>
+                        <li style="color: #008c58;" class="soft_skill" data-description="<b>Input</b> theme describes individuals who have a constant desire to learn, collect, and archive. They are naturally inquisitive mind-mappers who gather information, ideas, artifacts, or even relationships to use them for future utility.<br><b>Input</b> belongs to the <b>Strategic Thinking domain</b>, meaning people with this strength possess the drive to absorb data, analyze situations, and expand the team's collective knowledge.">Input</li>
+                    </ol>
+
+                    <div class="clifton_description" id="clifton_description">
+                        <p>Hover over trait, to view the description.</p><br><br><br><br><br><br>
+                        <p>What are CliftonStrengths? Learn <u><a href="https://www.gallup.com/cliftonstrengths/en/253715/34-cliftonstrengths-themes.aspx" target="_blank"><b>here</b></a></u>.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="line_container_bot">
+            <svg viewBox="0 0 1000 10" width="100%" height="5" preserveAspectRatio="none">
+                <rect x="0" y="0" width="1000" height="5" fill="black" id="slim_line"/>
+            </svg>
+        </div>
+
+    </div>
+
+    <div class="slides" id="Contact">
+
+        <div class="line_container_top">
+            <svg viewBox="0 0 1000 10" width="100%" height="10" preserveAspectRatio="none">
+                <rect x="0" y="0" width="1000" height="5" fill="black" id="thick_line"/>
+            </svg>
+        </div>
+
+        <h1>Let's connect</h1>
+
+        <p class="contact_message">I enjoy talking about QA, software development, and the projects people are working on. Whether you have a question, an idea, or just want to say hi - feel free to reach out, I'm always happy to chat.</p>
+
+        <div class="contact_cards">
+
+            <a class="card" href="https://www.linkedin.com/in/miłosz-hawryluk-00ba2b340/" target="_blank">
+                <img class="contact_icons" src="images/icons/icon-linkedin.png" alt="icon-linkedin"/>
+                <p>LinkedIn</p>
+                <span>Connect with me</span>
+            </a>
+
+            <div class="card email_card" id="emailCard" data-email="mhawryluk.contact@gmail.com">
+                <img src="images/icons/icon-email.png" alt="icon-email"/>
+                <p>Email</p>
+                <span id="emailLabel">mhawryluk.contact@gmail.com</span>
+            </div>
+
+        </div>
+
+        <p class="schedule_note">
+            <i class="fa-regular fa-calendar"></i>
+            Prefer to talk things through? Drop me a message and we can schedule a quick call or meeting.
+        </p>
+
+        <div class="line_container_bot">
+            <svg viewBox="0 0 1000 10" width="100%" height="5" preserveAspectRatio="none">
+                <rect x="0" y="0" width="1000" height="5" fill="black" id="slim_line"/>
+            </svg>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

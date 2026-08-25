@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Experience - Other</title>
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="style_experience.css">
+    <script defer src="data_other.js"></script>
+    <script defer src="script_experience.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <div class="navbar">
+            <ul class="navbar_list">
+                <li><a href="../../index.html#Experience" class="back_link"><i class="fa-solid fa-arrow-left"></i></a></li>
+                <li>|</li>
+                <li class="nav_link"><a href="experience_gamedev.html">Gamedev</a></li>
+                <li>|</li>
+                <li class="nav_link"><a href="experience_websites.html">Websites</a></li>
+                <li>|</li>
+                <li class="nav_link"><a href="experience_other.html" class="active">Other</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="slides">
+
+        <div class="line_container_top">
+            <svg viewBox="0 0 1000 10" width="100%" height="10" preserveAspectRatio="none">
+                <rect x="0" y="0" width="1000" height="5" fill="black"/>
+            </svg>
+        </div>
+
+        <div class="left_panel">
+
+            <button class="sidemenu_button dropdown_button" data-id="it">
+                <b>IT</b>
+                <i class="fa fa-caret-down"></i>
+            </button>
+
+            <div class="proj_list">
+
+                <button class="sidemenu_button project_button" data-id="flex-it" data-company="it">
+                    <img src="../../images/projects/flex-banner.jpg" alt="flex">
+                </button>
+
+                <button class="sidemenu_button project_button" data-id="starostwo" data-company="it">
+                    <img src="../../images/projects/white-banner.jpg" alt="">
+                    <b style="color: #3f3f3f">DAO Tczew</b>
+                </button>
+
+            </div>
+
+            <button class="sidemenu_button dropdown_button" data-id="other">
+                <b>OTHER</b>
+                <i class="fa fa-caret-down"></i>
+            </button>
+
+            <div class="proj_list">
+
+                <button class="sidemenu_button project_button" data-id="dobre-warsztaty" data-company="other">
+                    <img src="../../images/projects/dobwar-banner.png" alt="flex">
+                </button>
+
+                <button class="sidemenu_button project_button" data-id="flex-other" data-company="other">
+                    <img src="../../images/projects/flex-banner.jpg" alt="flex">
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="right_panel">
+
+            <div class="project_header">
+                <div class="project_title_box">
+                    <h2 class="project_name"></h2>
+                </div>
+                <div class="project_menu_box">
+                    <ul class="project_menu"></ul>
+                </div>
+            </div>
+
+            <div class="project_content">
+
+                <div class="project_text"></div>
+
+                <div class="project_image">
+                    <img src="" alt="">
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="line_container_bot">
+            <svg viewBox="0 0 1000 10" width="100%" height="5" preserveAspectRatio="none">
+                <rect x="0" y="0" width="1000" height="5" fill="black"/>
+            </svg>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
