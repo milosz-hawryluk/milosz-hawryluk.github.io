@@ -213,12 +213,14 @@ const companies = [
     {
         id: 'other',
         name: 'Other',
+        image: '../../images/tiles/websites-img.jpg',
         color: '#4D4D4D',
-        tabs: ['Story', 'Career Path', 'Achievements'],
+        tabs: ['Story'],
         content: {
-            story:        '<p>Historia innych projektów.</p>',
-            'career path': '<p>Ścieżka kariery.</p>',
-            achievements: '<p>Osiągnięcia.</p>'
+            story:
+                `<p>Building small web projects from scratch - including this portfolio - is mostly driven by curiosity and a genuine enjoyment of creating things. I like having a space where I can experiment with code, build something useful from the ground up, and see immediate results.</p><br>
+
+                <p>At the same time, it’s a great way for me to keep growing professionally. Getting my hands dirty with HTML, CSS, and JavaScript helps me better understand how websites are actually put together behind the scenes, which naturally makes me a more aware and effective tester.</p>`,
         },
         projects: [
             {
@@ -238,6 +240,8 @@ const companies = [
                             <span class="tag">Gimp</span>
                             <span class="tag">Claude</span>
                             <span class="tag">ChatGPT</span>
+                            <span class="tag">Git</span>
+                            <span class="tag">GitHub</span>
                         </div>`,
                 }
             },

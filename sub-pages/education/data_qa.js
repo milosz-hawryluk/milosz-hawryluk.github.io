@@ -6,7 +6,7 @@ const items = [
         icon: 'fa-solid fa-award',
         header: 'ISTQB - CTFL',
         text:
-            `<p>After three years of experience as a game tester, I decided to pursue the ISTQB Certified Tester Foundation Level (CTFL) certification. At that point in my career, I knew that software testing was an area I wanted to continue developing in, and I wanted to strengthen my theoretical knowledge and expand the skills I had gained through practical experience.</p><br>
+            `<p>After four years of experience as a game tester, I decided to pursue the ISTQB Certified Tester Foundation Level (CTFL) certification. At that point in my career, I knew that software testing was an area I wanted to continue developing in, and I wanted to strengthen my theoretical knowledge and expand the skills I had gained through practical experience.</p><br>
 
             <p>I prepared for the exam independently, using freely available materials and educational content on YouTube. Passing the certification exam was an important milestone for me, as it allowed me to validate my practical experience with a recognized testing qualification and gave me a stronger foundation for further growth in software testing.</p>`,
         skills: ['ISTQB - CTFL', 'Software Testing', 'Test Design', 'Test Analysis', 'Test Planning', 'Defect Management', 'Test Execution', 'Software Quality Assurance', 'Testing Fundamentals'],

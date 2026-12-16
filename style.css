@@ -145,6 +145,17 @@ a:hover {
     background: #222;
 }
 
+.footer {
+/*version number*/
+    position: absolute;
+    bottom: 0;
+    z-index: 9999;
+    right: 0;
+    margin: 10px;
+    font-size: 10px;
+    color: #4D4D4D;
+}
+
 .nav_link a.active {
 
     color: black;

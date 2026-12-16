@@ -1,4 +1,4 @@
-// ── DANE GAMEDEV ─────────────────────────────────────────────────────────────────────
+// ── DANE GAME DEV ─────────────────────────────────────────────────────────────────────
 
 const companies = [
     {
@@ -129,7 +129,7 @@ const companies = [
                 tabs: ['Story', 'Duties', 'Tools', 'Platforms'],
                 content: {
                     story:
-                        `<p>A first-person RPG developed by Obsidian Entertainment, set in the fantasy world of Eora, known from the Pillars of Eternity series. Players explore the mysterious Living Lands region as an envoy of the Aedyran Empire.</p><br>
+                        `<p>A first-person RPG developed by Obsidian Entertainment, set in the fantasy world of Eora, known for the Pillars of Eternity series. Players explore the mysterious Living Lands region as an envoy of the Aedyran Empire.</p><br>
 
                         <p>I joined the project in 2024, about a year before release, and stayed on a bit past launch. I worked as part of a QLOC team of around 20 testers, cooperating with Obsidian on a daily basis, covering everything from core QA testing to investigating customer support tickets after launch.</p>`,
                     duties:
@@ -204,8 +204,6 @@ const companies = [
                             <span class="tag">Achievements testing</span>
                             <span class="tag">Accessibility testing</span>
                             <span class="tag">Need More Information (NMI) ticket triage</span>
-                        </div><br><br>
-                        <div class="tag-list">
                             <span class="tag">Build deployment to consoles</span>
                             <span class="tag">Daily feedback reporting to Test Lead</span>
                             <span class="tag">Feature feedback for client</span>
