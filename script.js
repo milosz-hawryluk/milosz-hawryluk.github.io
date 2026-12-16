@@ -12,16 +12,24 @@ setTimeout(function () {
     });
 }, 1000);
 
-fetch('./package.json')
-    .then(response => response.json())
-    .then(data => {
-        const versionElement = document.getElementById('app-version');
-        if (versionElement) {
-            versionElement.textContent = `v${data.version}`;
-        }
-    })
-    .catch(error => console.error("Couldn't load version:", error));
-
+document.addEventListener('DOMContentLoaded', () => {
+    fetch('./package.json')
+        .then(response => {
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            return response.json();
+        })
+        .then(data => {
+            const versionElement = document.getElementById('app-version');
+            if (versionElement) {
+                versionElement.textContent = `v${data.version}`;
+            } else {
+                console.warn('Nie znaleziono elementu #app-version w HTML');
+            }
+        })
+        .catch(error => console.error("Couldn't load version:", error));
+});
 
 // Scrolling the pages and highlighting the navbar
 
