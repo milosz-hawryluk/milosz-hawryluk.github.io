@@ -136,31 +136,21 @@ const programmingLanguages = [
 
 programmingLanguages.sort((a, b) => b.percentage - a.percentage);
 
-for (let i = 0; i < programmingLanguages.length; i++) {
+programmingLanguages.forEach((language, i) => {
+    const column = document.querySelector(i < 5 ? '#bars' : '#bars_two');
 
-    if (i < 5) {
-        $('<div class="results"/>')
-            .text(programmingLanguages[i].name)
-            .appendTo('#bars');
+    const label = document.createElement('div');
+    label.className = 'results';
+    label.textContent = language.name;
 
-        let bar = $('<div class="bar"/>')
-            .appendTo('#bars');
+    const bar = document.createElement('div');
+    bar.className = 'bar';
 
-        animateBar(bar[0], programmingLanguages[i].percentage);
-    }
+    column.appendChild(label);
+    column.appendChild(bar);
 
-    else if (i >= 5) {
-
-        $('<div class="results"/>')
-            .text(programmingLanguages[i].name)
-            .appendTo('#bars_two');
-
-        let bar = $('<div class="bar"/>')
-            .appendTo('#bars_two');
-
-        animateBar(bar[0], programmingLanguages[i].percentage);
-    }
-}
+    animateBar(bar, language.percentage);
+});
 
 function animateBar(elem, targetWidth) {
     let width = 0;

@@ -143,7 +143,7 @@ const companies = [
             {
                 id: 'euczelnia',
                 name: 'eUczelnia',
-                image: '../../images/projects/euczelnia-full.png',
+                image: '../../images/projects/euczelnia-full.jpg',
                 tabs: ['Story', 'Duties', 'Tools', 'Platforms'],
                 content: {
                     story:
